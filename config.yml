@@ -96,21 +96,21 @@ params:
   systems:
     - name: Internet access
       category: Network
-    - name: Container host
+    - name: Container hosts
       category: Servers
     - name: DNS and DHCP server
       category: Servers
-    - name: Primary NAS
+    - name: Media NAS
       category: Servers
     - name: Backup NAS
       category: Servers
-    - name: Plex
+    - name: Streaming
       category: Services
-      link: https://app.plex.tv/
-    - name: Overseerr
-      description: Request service for Plex
+      link: https://jellyfin.chris.dev/
+    - name: Jellyseerr
+      description: Request service for streaming
       category: Services
-      link: https://overseerr.chrisforte.dev/
+      link: https://requests.chrisforte.dev/
     - name: CalDAV and CardDAV
       description: Shared calendar, tasks, and address books
       category: Services
@@ -121,13 +121,9 @@ params:
     - name: Download services
       description: Frontend, service containers for *arrs
       category: Services
-    - name: Tiny Tiny RSS
+    - name: RSS
       category: Services
-      link: https://rss.chrisforte.dev/
-    - name: Jellyfin
-      category: Services
-      link: https://jellyfin.chrisforte.dev/
-
+      link: https://freshrss.chrisforte.dev/
   # What date format to use?
   # Hugo formatting docs:
   # https://gohugo.io/functions/format/#hugo-date-and-time-templating-reference
