@@ -4,9 +4,9 @@ date: 2026-12-01 12:00:00
 resolved: false
 severity: down
 affected:
-  - Primary NAS
+  - Media NAS
   - Download services
-  - Jellyfin
+  - Streaming
 section: issue
 ---
 
